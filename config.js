@@ -1,5 +1,11 @@
 // Stylelist settings. Edit this file, save, and re-upload (or let your host redeploy).
 window.CFG = {
+  // DEMO MODE for affiliate links. Set to false once real Cuelinks/EarnKaro templates are added below.
+  cuelinksDemo: true,
+
+  // Optional banner shown on Home and Shop, for example 'End of season sale on Myntra and Ajio'. Leave '' to hide.
+  saleNote: '',
+
   // Where the product catalog comes from. Keep 'products.csv' or paste a Google Sheets
   // "Publish to web" CSV link so you can update products without touching code.
   catalogUrl: 'products.csv',
@@ -18,6 +24,8 @@ window.CFG = {
   templates: {
     myntra: '',
     meesho: '',
+    ajio: '',
+    'tata cliq': '',
     flipkart: '',   // optional: use a network template instead of the direct affid
     amazon: ''      // optional: same for Amazon
   },
