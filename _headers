@@ -1,0 +1,14 @@
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/products.csv
+  Cache-Control: no-cache
+/config.js
+  Cache-Control: no-cache
+/sync.js
+  Cache-Control: no-cache
+/offers.js
+  Cache-Control: no-cache
