@@ -6,7 +6,7 @@ const cfg=window.SL_FIREBASE;
 if(!cfg||!cfg.apiKey||!window.firebase){window.SLSYNC={on:false,card:()=>''};return}
 firebase.initializeApp(cfg);
 const auth=firebase.auth(),db=firebase.firestore();
-let em0='',first=false,user=null,agree=false,lastSig='',timer=null,lastSync=0,err='';
+let mode='in',busy=false,pw0='',em0='',first=false,user=null,agree=false,lastSig='',timer=null,lastSync=0,err='';
 const mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 const doc=()=>db.collection('users').doc(user.uid);
 const ready=()=>RESTORED||['fit','ward','sty','h2','w2','l2','s2','m2'].includes(V)||(typeof k2ok=='function'&&k2ok());
@@ -35,23 +35,27 @@ auth.getRedirectResult().catch(e=>{err='Sign-in failed: '+(e.code||e.message);dr
 setInterval(()=>{if(!user||!ready())return;const s=sigNow();if(s!==lastSig){clearTimeout(timer);timer=setTimeout(push,1500)}},4000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&user)pull()});
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='gc')agree=e.target.checked});
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target&&e.target.id==='pw'){const b=document.querySelector('[data-a=eml_in]');if(b)b.click()}});
-const fr=c=>({'auth/invalid-credential':'Email or password is not right.','auth/wrong-password':'Email or password is not right.','auth/invalid-login-credentials':'Email or password is not right.','auth/user-not-found':'No account with this email. Tap Create account.','auth/email-already-in-use':'This email already has an account. Tap Sign in.','auth/weak-password':'Password needs 6 or more characters.','auth/invalid-email':'Please enter a valid email.','auth/missing-password':'Please enter your password.','auth/too-many-requests':'Too many tries. Please wait a few minutes.','auth/operation-not-allowed':'Email sign-in is not turned on yet. Please use Google for now.','auth/network-request-failed':'No internet. Please try again.'}[c]||'Could not sign in. Please try again.');
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target&&e.target.id==='pw'){const b=document.querySelector('[data-a=eml_go]');if(b)b.click()}});
+const fr=c=>({'auth/invalid-credential':'Email or password is not right.','auth/wrong-password':'Email or password is not right.','auth/invalid-login-credentials':'Email or password is not right.','auth/user-not-found':'No account with this email. Tap Create account.','auth/email-already-in-use':'This email already has an account. Tap Sign in.','auth/weak-password':'Password needs 6 or more characters.','auth/invalid-email':'Please enter a valid email.','auth/missing-password':'Please enter your password.','auth/too-many-requests':'Too many tries. Please wait a few minutes.','auth/operation-not-allowed':'Email sign-up is not switched on yet. Please use Google for now.','auth/network-request-failed':'No internet. Please try again.'}[c]||'Could not sign in. Please try again.');
 document.addEventListener('click',async e=>{
-  const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
+  const b=e.target.closest('[data-a]');if(!b)return;let a=b.dataset.a;
+  if(a==='lm_in'||a==='lm_up'){e.stopImmediatePropagation();mode=a==='lm_up'?'up':'in';err='';const x=document.getElementById('em'),y=document.getElementById('pw');if(x)em0=x.value.trim();if(y)pw0=y.value;draw();return}
+  if(a==='pwv'){e.stopImmediatePropagation();const y=document.getElementById('pw');if(y){y.type=y.type==='password'?'text':'password';b.setAttribute('aria-pressed',y.type==='text');b.textContent=y.type==='text'?'Hide':'Show'}return}
+  if(a==='eml_go'){a=mode==='up'?'eml_up':'eml_in';if(busy){e.stopImmediatePropagation();return}}
   if(a==='gin'||a==='gin2'){e.stopImmediatePropagation();if(a==='gin2')agree=true;if(!agree){toast('Please tick the agreement first');return}
     const pr=new firebase.auth.GoogleAuthProvider();pr.setCustomParameters({prompt:'select_account'});
     try{await auth.signInWithPopup(pr)}catch(x){if(x.code==='auth/popup-blocked'||x.code==='auth/operation-not-supported-in-this-environment'){try{await auth.signInWithRedirect(pr);return}catch(y){x=y}}if(x.code!=='auth/popup-closed-by-user'&&x.code!=='auth/cancelled-popup-request'){err='Sign-in failed: '+(x.code||x.message);draw()}}}
-  else if(a==='eml_in'||a==='eml_up'||a==='eml_rs'){e.stopImmediatePropagation();const em=((document.getElementById('em')||{}).value||'').trim(),pw=(document.getElementById('pw')||{}).value||'';em0=em;err='';
+  else if(a==='eml_in'||a==='eml_up'||a==='eml_rs'){e.stopImmediatePropagation();const em=((document.getElementById('em')||{}).value||'').trim(),pw=(document.getElementById('pw')||{}).value||'';em0=em;pw0=pw;err='';
     if(!/^\S+@\S+\.\S+$/.test(em)){err='Please enter a valid email.';draw();return}
     if(a==='eml_rs'){try{await auth.sendPasswordResetEmail(em);toast('Password reset link sent. Check your email.')}catch(x){err=fr(x.code);draw()}return}
     if(!pw){err='Please enter your password.';draw();return}
-    try{if(a==='eml_up')await auth.createUserWithEmailAndPassword(em,pw);else await auth.signInWithEmailAndPassword(em,pw)}catch(x){err=fr(x.code);draw()}}
+    if(a==='eml_up'&&pw.length<6){err='Password needs 6 or more characters.';draw();return}
+    busy=true;draw();try{if(a==='eml_up')await auth.createUserWithEmailAndPassword(em,pw);else await auth.signInWithEmailAndPassword(em,pw);pw0=''}catch(x){err=fr(x.code);if(x.code==='auth/email-already-in-use')mode='in';if(x.code==='auth/user-not-found')mode='up'}busy=false;draw()}
   else if(a==='gout'){e.stopImmediatePropagation();try{await push()}catch(_){}try{await auth.signOut()}catch(_){}['sl_w','sl_sv','sl_taste','sl_p','sl_open','sl_k2p','sl_k2b','sl_k2later','sl_gone','sl_pend'].forEach(k=>{try{localStorage.removeItem(k)}catch(_){}});location.reload()}
   else if(a==='gdel'){e.stopImmediatePropagation();if(!confirm('Delete your cloud data and account? Data on this phone stays until you clear it.'))return;
     try{await doc().delete();try{await user.delete()}catch(_){await auth.signOut()}toast('Your cloud data was deleted')}catch(x){toast('Could not delete. Try again.')}}
 },true);
-window.SLSYNC={on:true,wait:()=>!first,err:()=>err,em:()=>em0,acct:()=>user?`<section class="k2acc" aria-label="Account"><b>Your account</b><p>Signed in as ${esc(user.email||user.displayName||'')}</p><button type="button" class="btn k2alt" data-a="gout">Sign out or switch account</button><button type="button" class="k2lk" data-a="gdel">Delete my cloud data</button></section>`:'',card(mini){
+window.SLSYNC={on:true,mode:()=>mode,busy:()=>busy,pw:()=>pw0,wait:()=>!first,err:()=>err,em:()=>em0,acct:()=>user?`<section class="k2acc" aria-label="Account"><b>Your account</b><p>Signed in as ${esc(user.email||user.displayName||'')}</p><button type="button" class="btn k2alt" data-a="gout">Sign out or switch account</button><button type="button" class="k2lk" data-a="gdel">Delete my cloud data</button></section>`:'',card(mini){
   if(user)return`<div class="card"><b>Signed in</b><br><span class="m">${esc(user.email||'')}${lastSync?' · saved '+new Date(lastSync).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}):''}</span>${err?`<p class="m" style="color:#C5221A">${esc(err)}</p>`:''}<p class="m">Your profile, wardrobe and saved looks are backed up and come back on any phone when you sign in. Your face and body photo are never uploaded.</p><button class="btn s" data-a="gout">Sign out</button><button class="btn l" data-a="gdel">Delete my cloud data</button></div>`;
   return`<div class="card"><b>${mini?'Already a member? Restore your data':'Save your profile'}</b><p class="m">Sign in with Google to keep your profile, wardrobe and saved looks safe and get them back on any phone. We store your style choices and wardrobe pieces. We never upload your face or body photo.</p>${err?`<p class="m" style="color:#C5221A">${esc(err)}</p>`:''}<label class="row m" style="gap:10px;align-items:flex-start"><input type="checkbox" id="gc" ${agree?'checked':''} style="width:22px;height:22px;flex:none;margin-top:2px"><span>I agree to the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and to saving this data to my account.</span></label><button class="btn" data-a="gin">Continue with Google</button></div>`}};
 draw();
