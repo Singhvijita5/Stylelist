@@ -12,3 +12,5 @@
   Cache-Control: no-cache
 /offers.js
   Cache-Control: no-cache
+/my_products.csv
+  Cache-Control: no-cache

@@ -1,0 +1,4 @@
+name,category,color,store,url,price,occasions,weather,for,image_url
+EXAMPLE Black cotton kurti,top,black,myntra,PASTE_PRODUCT_LINK_HERE,799,casual|office|college,all,women,
+EXAMPLE Blue straight jeans,bottom,blue,ajio,PASTE_PRODUCT_LINK_HERE,1299,casual|college,all,women,
+EXAMPLE White sneakers,shoes,white,flipkart,PASTE_PRODUCT_LINK_HERE,999,casual|college|travel,all,unisex,

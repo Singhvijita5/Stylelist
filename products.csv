@@ -1,130 +1,191 @@
-id,name,category,department,color,occasions,shapes,tones,styles,fit,color_family,image_url,price_meesho,url_meesho,price_flipkart,url_flipkart,price_myntra,url_myntra,price_amazon,url_amazon,weather,price_ajio,url_ajio,price_tatacliq,url_tatacliq
-1,Structured shoulder shirt,t,u,#EFE3CF,office|college|interview,pear|rect,nw,cl|mn,n,N,,1109,,1179,,1379,,1259,,all,1229,,1209,
-2,Wrap-front blouse,t,w,#B5553A,office|party|interview|date|brunch,hourglass|pear,w,cl|iw,f,E,,999,,1169,,1229,,1249,,all,1139,,1159,
-3,Peplum top,t,w,#1F3A5F,office|party|interview|date,rect|apple,cn,cl|tr,f,B,,889,,1039,,1099,,1109,,all,,,1049,
-4,V-neck knit top,t,w,#6B7B3A,casual|college|brunch|travel,apple|hourglass,w,mn|bh,n,E,,779,,829,,959,,879,,all,809,,899,
-5,Soft drape tee,t,w,#C9B8E8,casual|college|brunch|travel|beach|gym,inv|rect,c,tr|mn,r,P,,589,,619,,729,,659,,all,659,,629,
-6,Classic white tee,t,u,#FFFFFF,casual|college|office|brunch|travel|beach|gym,all,nwc,mn|sw|cl,n,N,,489,,569,,599,,609,,all,,,559,
-7,Ruffle sleeve top,t,w,#E8A5B5,party|casual|date|brunch|travel,hourglass|pear,cw,tr|bh,n,P,,869,,929,,1079,,989,,all,939,,979,
-15,Cotton kurti top,t,w,#D98A4B,casual|office|college|interview|brunch|travel|festive|puja,all,wn,iw|bh,r,E,,839,,889,,1039,,949,,all,919,,919,
-17,Oxford shirt,t,m,#C9D6E8,office|college|casual|interview|brunch|travel,all,nc,cl|mn,n,N,,1129,,1209,,1399,,1289,,all,1189,,1289,
-18,Crew-neck tee,t,u,#14110F,casual|college|party|date|brunch|travel|beach|gym,all,nwc,mn|sw,n,N,,589,,629,,729,,669,,all,609,,629,
-19,Polo shirt,t,m,#1F3A5F,casual|office|college|brunch|travel,all,cn,cl,n,B,,739,,869,,919,,929,,all,,,849,
-20,Oversized hoodie,t,u,#6B7280,casual|college|brunch|travel|gym,all,nc,sw|tr,r,N,,1199,,1409,,1479,,1499,,all,1369,,1399,
-21,Short kurta,t,m,#E8D9B5,party|casual|office|interview|date|brunch|travel|festive|puja,all,wn,iw,r,N,,1199,,1279,,1479,,1359,,all,1279,,1359,
-22,Printed shirt,t,u,#B5553A,party|casual|date|brunch|travel|beach,all,w,bh|tr,r,E,,909,,1069,,1129,,1139,,all,999,,1099,
-23,Linen overshirt,t,u,#D8C3A5,office|casual|interview|brunch|travel|beach,all,wn,mn|cl,r,N,,1289,,1519,,1599,,1609,,all,,,1459,
-31,Formal white shirt,t,m,#F6F6F2,office|college|interview,all,nwc,cl|mn,n,N,,1109,,1179,,1379,,1259,,all,1159,,1279,
-32,Checked casual shirt,t,m,#8A3B2E,casual|college|brunch|travel,all,wn,cl|sw,r,E,,829,,979,,1029,,1039,,all,979,,939,
-33,Denim shirt,t,m,#5B7FA6,casual|college|brunch|travel,all,nc,sw|tr,n,B,,969,,1139,,1199,,1209,,all,,,1119,
-34,Mandarin collar shirt,t,m,#2F4F4F,office|party|casual|interview|date|brunch|travel,all,nwc,mn|cl,f,E,,1209,,1289,,1499,,1369,,all,1299,,1349,
-35,Graphic tee,t,m,#222222,casual|college|brunch|travel|beach|gym,all,nwc,sw|tr,r,N,,499,,529,,619,,569,,all,529,,569,
-36,Henley tee,t,m,#7A8B6F,casual|college|brunch|travel|beach|gym,all,wn,mn,f,E,,609,,719,,759,,759,,all,,,679,
-37,Nehru jacket,t,m,#1F3A5F,party|office|interview|date|festive|puja|wedding,all,nc,iw|cl,f,B,,2619,,2789,,3239,,2969,,all,2899,,2849,
-38,Pathani kurta,t,m,#2F2F2F,party|casual|date|brunch|travel|festive|puja,all,nwc,iw,r,N,,1529,,1619,,1889,,1729,,all,1659,,1689,
-39,Sweatshirt,t,m,#6B7280,casual|college|brunch|travel,all,nwc,sw,r,N,,899,,1059,,1119,,1129,,all,,,1069,
-301,Silk evening blouse,t,w,#1F2A44,party|office|interview|date|festive|puja|wedding,hourglass|pear|rect,cnw,cl|tr,f,B,,,,,,29699,,27159,,all,26719,,29569,
-302,Cashmere knit top,t,u,#E3D5C0,office|casual|party|interview|date|brunch|travel,all,nw,cl|mn,n,N,,,,,,35009,,35359,,all,35539,,34129,
-8,A-line midi skirt,b,w,#1F3A5F,office|party|college|interview|date|brunch,pear|hourglass,cn,cl|iw,n,B,,1269,,1349,,1569,,1439,,all,1339,,1449,
-9,Straight-leg trousers,b,u,#D8C3A5,office|casual|interview|brunch|travel,apple|rect|pear,wn,cl|mn,n,N,,1399,,1639,,1729,,1749,,all,,,1559,
-10,Wide-leg trousers,b,u,#2A2530,office|party|casual|interview|date|brunch|travel,inv|rect|hourglass,cn,tr|sw|mn,r,N,,1279,,1499,,1579,,1599,,all,1489,,1459,
-11,High-waist jeans,b,w,#4A6A8A,casual|college|brunch|travel,hourglass|rect|pear,nc,sw|tr,f,N,,1199,,1279,,1479,,1359,,all,1299,,1329,
-12,Flared palazzo,b,w,#8A4B2F,casual|party|date|brunch|travel|beach|festive|puja,inv|rect,w,bh|iw,r,E,,999,,1169,,1229,,1249,,all,1119,,1179,
-13,Relaxed ankle jeans,b,u,#9DB7D5,casual|college|brunch|travel,all,nc,sw|tr,r,N,,1049,,1229,,1299,,1309,,all,,,1269,
-14,Pleated trousers,b,u,#6B5E4F,office|interview,apple|rect,wn,cl,n,E,,1299,,1379,,1609,,1469,,all,1449,,1399,
-16,Straight kurta pants,b,w,#F1E7D3,casual|office|college|interview|brunch|travel|festive|puja,all,wn,iw,n,N,,899,,1049,,1109,,1119,,all,,,1049,
-24,Slim chinos,b,m,#C8B79A,office|casual|college|interview|brunch|travel,all,wn,cl|mn,f,N,,1379,,1469,,1709,,1569,,all,1519,,1519,
-25,Straight jeans,b,u,#3F5F8A,casual|college|party|date|brunch|travel,all,nc,sw|cl,n,N,,1259,,1339,,1559,,1419,,all,1349,,1409,
-26,Jogger pants,b,u,#2A2530,casual|college|brunch|travel|gym,all,nwc,sw|tr,r,N,,979,,1149,,1209,,1219,,all,,,1169,
-27,Cargo pants,b,u,#6B7B3A,casual|college|brunch|travel,all,w,sw|tr,r,E,,1479,,1579,,1839,,1679,,all,1529,,1579,
-28,Kurta pyjama bottom,b,m,#F1E7D3,party|casual|date|brunch|travel|festive|puja|wedding,all,wn,iw,n,N,,929,,989,,1149,,1059,,all,1029,,1009,
-29,Tailored trousers,b,u,#1F2A44,office|party|interview|date,all,cn,cl,n,B,,1479,,1739,,1829,,1849,,all,,,1719,
-41,Formal trousers,b,m,#2B2B30,office|interview,all,nwc,cl|mn,n,N,,1279,,1369,,1589,,1449,,all,1439,,1379,
-42,Slim-fit jeans,b,m,#2F4A6E,casual|college|party|date|brunch|travel,all,nc,cl|sw|tr,f,B,,1499,,1759,,1849,,1869,,all,1729,,1729,
-43,Tapered cargo pants,b,m,#6B705C,casual|college|brunch|travel,all,wn,sw|tr,r,E,,1209,,1419,,1499,,1509,,all,,,1419,
-44,Track pants,b,m,#222222,casual|college|brunch|travel|gym,all,nwc,sw,r,N,,779,,829,,959,,879,,all,819,,889,
-45,Dhoti pants,b,m,#F1E7D3,party|casual|date|brunch|travel|festive|puja|wedding,all,wn,iw,r,N,,1089,,1159,,1349,,1229,,all,1119,,1159,
-46,Slim formal chinos,b,m,#8B8F94,office|party|interview|date,all,nwc,cl|mn,f,N,,1379,,1629,,1709,,1729,,all,,,1579,
-51,Sherwani set,d,m,#8C6D3F,party|date|festive|wedding,all,wn,iw,n,E,,7709,,8209,,9549,,8729,,all,8459,,8459,
-52,Bandhgala suit set,d,m,#1B1B2F,party|office|interview|date|festive|wedding,all,nc,cl|iw,f,N,,8319,,9779,,10289,,10399,,all,9409,,9789,
-53,Tracksuit set,d,m,#2D3748,casual|college|gym|wedding,all,nwc,sw,r,N,,2099,,2469,,2589,,2619,,all,,,2519,
-54,Linen shirt set,d,m,#D8C3A5,casual|office|interview|brunch|travel|beach,all,wn,mn,r,N,,2419,,2579,,2999,,2739,,all,2499,,2579,
-55,Kurta Nehru set,d,m,#B08968,party|casual|date|brunch|travel|festive|puja|wedding,all,wn,iw,n,E,,3779,,4019,,4679,,4269,,all,4189,,4099,
-61,Formal oxford shoes,f,m,#2B1B14,office|party|interview|date,all,wn,cl,n,E,,2139,,2279,,2649,,2419,,all,2299,,2399,
-62,Leather sneakers,f,m,#F4F1EC,casual|college|office|brunch|travel|gym,all,nwc,mn|sw,n,N,,1909,,2249,,2369,,2389,,all,2119,,2299,
-63,Mojari juttis,f,m,#B8863B,party|casual|date|brunch|travel|festive|puja,all,wn,iw,n,E,,1049,,1229,,1299,,1309,,all,,,1169,
-64,Sports shoes,f,m,#1F3A5F,casual|college|brunch|travel|gym,all,nc,sw|tr,n,B,,1729,,1839,,2139,,1959,,all,1919,,1879,
-65,Leather sandals,f,m,#6B4226,casual|party|college|date|brunch|travel|festive|wedding,all,wn,cl,n,E,,1009,,1069,,1249,,1139,,summer|monsoon,1089,,1119,
-71,Backpack,ba,m,#2B2B30,college|casual|office|interview|brunch|travel,all,nwc,sw|mn,n,N,,1539,,1639,,1909,,1749,,all,1619,,1759,
-72,Messenger bag,ba,m,#6B4226,office|college|casual|interview|brunch|travel,all,wn,cl,n,E,,1829,,2149,,2259,,2289,,all,1979,,2049,
-73,Duffel bag,ba,m,#3A3F47,casual|college|brunch|travel|gym,all,nwc,sw,n,N,,1609,,1899,,1999,,2019,,all,,,1839,
-74,Chronograph watch,wa,m,#9A9A9A,office|party|casual|interview|date|brunch|travel|festive|wedding,all,nwc,cl|mn,n,N,,3459,,3679,,4279,,3919,,all,3759,,3829,
-75,Smart watch,wa,m,#14110F,casual|college|office|interview|brunch|travel|gym|festive|wedding,all,nwc,mn|sw,n,N,,4199,,4459,,5199,,4749,,all,4469,,4739,
-76,Leather strap watch,wa,m,#6B4226,office|casual|party|interview|date|brunch|travel|festive|wedding,all,wn,cl,n,E,,2279,,2679,,2819,,2849,,all,,,2759,
-77,Aviator sunglasses,gl,m,#8A6B2F,casual|party|college|date|brunch|travel|beach|gym,all,wn,cl|tr,n,N,,1129,,1209,,1399,,1289,,all,1269,,1219,
-78,Wayfarer sunglasses,gl,m,#14110F,casual|college|party|date|brunch|travel|beach|gym,all,nwc,sw|tr,n,N,,849,,899,,1049,,959,,all,929,,929,
-81,Formal leather belt,be,m,#2B1B14,office|party|interview|date,all,wn,cl,n,E,,769,,819,,949,,869,,all,789,,819,
-82,Casual canvas belt,be,m,#556B2F,casual|college|brunch|travel,all,wn,sw,n,E,,409,,489,,509,,519,,all,479,,469,
-83,Black stud earrings,ea,m,#14110F,party|casual|date|brunch|travel,all,nwc,sw|tr,n,N,,399,,469,,499,,499,,all,,,469,
-84,Silver chain,ne,m,#B8B8B8,casual|party|college|date|brunch|travel|festive|wedding,all,nwc,sw|tr,n,N,,859,,919,,1069,,979,,all,919,,979,
-85,Oxidised pendant chain,ne,m,#7A7A7A,party|casual|date|brunch|travel|festive|wedding,all,nwc,tr|iw,n,N,,669,,709,,829,,759,,all,699,,769,
-101,White sneakers,f,u,#FFFFFF,casual|college|office|party|date|brunch|travel|gym,all,nwc,sw|mn|tr,n,N,,1279,,1369,,1589,,1449,,all,1389,,1419,
-102,Ballet flats,f,w,#D8C3A5,office|casual|party|interview|date|brunch|travel|beach,all,wn,cl|mn,n,N,,829,,979,,1029,,1039,,all,929,,989,
-103,Block-heel sandals,f,w,#C98A3A,party|office|interview|date|beach|festive|wedding,all,wn,cl|iw,n,E,,1049,,1229,,1299,,1309,,summer|monsoon,,,1269,
-104,Leather loafers,f,u,#3B2A20,office|casual|college|interview|brunch|travel,all,wn,cl|mn,n,E,,1729,,1839,,2139,,1959,,all,1939,,1859,
-105,Ankle boots,f,u,#2A2530,casual|party|college|date|travel,all,cn,tr|sw,n,N,,1929,,2049,,2389,,2179,,all,2119,,2119,
-106,Kolhapuri flats,f,u,#B5753A,casual|party|college|date|brunch|travel|beach|festive|puja,all,w,iw|bh,n,E,,729,,859,,909,,919,,all,,,859,
-107,Stiletto heels,f,w,#C21E56,party|date|festive|wedding,all,cw,tr,n,B,,1569,,1669,,1949,,1779,,all,1649,,1789,
-108,Running shoes,f,u,#2E86AB,casual|college|brunch|travel|gym,all,cn,sw,n,B,,1439,,1529,,1779,,1629,,all,1479,,1529,
-111,Tote bag,ba,u,#8A4B2F,office|casual|college|interview|brunch|travel|beach,all,wn,cl|mn,n,E,,1029,,1089,,1269,,1159,,all,1089,,1159,
-112,Crossbody bag,ba,u,#1F3A5F,casual|college|party|office|interview|date|brunch|travel|gym,all,cn,tr|sw,n,B,,829,,979,,1029,,1039,,all,909,,1009,
-113,Clutch,ba,w,#C9A24A,party|date|festive|wedding,all,wn,iw|cl,n,E,,719,,849,,899,,909,,all,,,819,
-121,Classic watch,wa,u,#B8B8B8,office|casual|college|party|interview|date|brunch|travel|gym,all,nwc,cl|mn,n,N,,1539,,1639,,1909,,1749,,all,1609,,1779,
-122,Gold watch,wa,u,#C9A24A,office|party|interview|date|festive|puja|wedding,all,wn,cl,n,E,,2079,,2439,,2569,,2599,,all,2449,,2349,
-131,Black sunglasses,gl,u,#14110F,casual|college|party|date|brunch|travel|beach|gym,all,nwc,sw|tr,n,N,,599,,639,,739,,679,,all,669,,639,
-132,Round glasses,gl,u,#6B4A2B,office|casual|college|interview|brunch|travel,all,wn,mn|cl,n,E,,749,,879,,929,,929,,all,859,,859,
-141,Brown leather belt,be,u,#6B4226,office|casual|college|interview|brunch|travel,all,wn,cl,n,E,,509,,549,,639,,579,,all,559,,559,
-142,Black belt,be,u,#14110F,office|party|casual|interview|date|brunch|travel,all,nwc,cl|mn,n,N,,459,,539,,569,,569,,all,519,,539,
-151,Gold hoops,ea,w,#C9A24A,party|office|casual|interview|date|brunch|travel|festive|puja|wedding,all,wn,tr|bh|iw,n,E,,509,,549,,639,,579,,all,549,,569,
-152,Silver studs,ea,u,#C0C0C0,office|casual|college|party|interview|date|brunch|travel|puja,all,cn,mn|cl,n,N,,329,,389,,409,,409,,all,359,,399,
-161,Gold chain,ne,u,#C9A24A,party|office|casual|interview|date|brunch|travel|festive|puja|wedding,all,wn,tr|cl,n,E,,769,,819,,949,,869,,all,809,,879,
-162,Pearl necklace,ne,w,#F3EDE2,party|office|interview|date|festive|puja|wedding,all,cwn,cl|iw,n,N,,999,,1169,,1229,,1249,,all,1079,,1119,
-201,Wrap midi dress,d,w,#7A2E3A,party|office|casual|interview|date|brunch|travel|beach,all,wn,cl|iw,f,E,,1879,,2009,,2329,,2129,,all,1999,,2129,
-202,Empire-waist dress,d,w,#2E6B5B,party|casual|date|brunch|travel|beach,all,cw,bh|tr,n,B,,1579,,1859,,1959,,1969,,all,1729,,1919,
-203,Fit-and-flare dress,d,w,#3B2A6B,party|office|interview|date|beach,all,cn,cl|tr,f,B,,1929,,2279,,2399,,2419,,all,,,2189,
-204,Belted shirt dress,d,w,#C98A3A,office|casual|college|interview|brunch|travel|beach,all,wn,cl|mn,n,E,,1559,,1659,,1929,,1759,,all,1709,,1709,
-205,Floral maxi dress,d,w,#E8A5B5,party|casual|college|date|brunch|travel|beach,all,cw,bh|tr,r,P,,1679,,1789,,2079,,1899,,all,1809,,1879,
-206,Denim mini dress,d,w,#4A6A8A,casual|college|party|date|brunch|travel|beach,all,nc,sw|tr,n,N,,1299,,1529,,1609,,1629,,all,,,1559,
-207,Anarkali kurta set,d,w,#B5553A,party|office|casual|interview|date|brunch|travel|festive|puja|wedding,all,wn,iw,r,E,,2179,,2329,,2699,,2469,,all,2249,,2319,
-208,Cotton saree,d,w,#D98A4B,party|office|casual|interview|date|brunch|festive|puja|wedding,all,wn,iw|cl,n,E,,2539,,2709,,3149,,2879,,all,2819,,2759,
-209,Kurta pyjama set,d,m,#E8D9B5,party|casual|date|brunch|travel|festive|puja|wedding,all,wn,iw,r,N,,1809,,2129,,2239,,2259,,all,,,2109,
-210,Linen co-ord set,d,u,#D8C3A5,casual|office|college|interview|brunch|travel|beach,all,wn,mn|cl,r,N,,1829,,2159,,2269,,2299,,all,2049,,2179,
-211,Utility jumpsuit,d,w,#6B7B3A,casual|college|party|date|wedding,all,w,sw|tr,r,E,,1629,,1729,,2009,,1839,,all,1689,,1869,
-303,Tailored wool trousers,b,u,#14110F,office|party|interview|date,all,nwc,cl|mn,n,N,,,,,,41929,,42419,,all,,,41749,
-304,Pleated silk skirt,b,w,#6B1E3A,party|office|interview|date|festive|puja|wedding,hourglass|pear|rect,cw,cl|tr,f,E,,,,,,40709,,37239,,all,37799,,39359,
-305,Handwoven silk saree,d,w,#8A1F3D,party|date|festive|puja|wedding,all,wn,iw|cl,n,E,,,,,,98799,,90249,,all,89799,,97359,
-306,Embroidered lehenga set,d,w,#B08D57,party|date|festive|wedding,all,wn,iw,f,E,,,,,,110969,,112199,,all,,,107119,
-307,Satin evening gown,d,w,#14213D,party|date|festive|wedding,hourglass|pear|rect,cn,cl|tr,f,B,,,,,,91939,,84149,,all,88039,,86279,
-308,Tailored wool suit set,d,u,#2B2B30,office|party|interview|date|wedding,all,nwc,cl|mn,n,N,,,,,,81929,,74879,,all,76839,,78399,
-309,Leather heels,f,w,#14110F,party|office|interview|date|festive|wedding,all,nwc,cl,n,N,,,,,,32609,,32959,,all,,,33439,
-310,Leather loafers,f,u,#4A2E1F,office|casual|interview|brunch|travel,all,nwc,cl|mn,n,E,,,,,,28649,,28999,,all,27089,,29979,
-311,Leather handbag,ba,w,#14110F,party|office|interview|date|wedding,all,nwc,cl,n,N,,,,,,76379,,69839,,all,73839,,70919,
-312,Automatic watch,wa,u,#B08D57,office|party|interview|date|festive|wedding,all,nwc,cl|mn,n,N,,,,,,100899,,101919,,all,100389,,100389,
-401,Denim jacket,ja,u,#5B7FA6,casual|college|brunch|travel|date,all,nwc,cl|mn,n,B,,1199,,1299,,1499,,1349,,winter,1349,,1299,
-402,Knit cardigan,ja,u,#B8A58A,office|casual|college|brunch|date|interview,all,nwc,cl|mn,n,N,,899,,979,,1199,,1049,,winter,1019,,1019,
-403,Tailored blazer,ja,u,#2A2A3A,office|interview|party|date|wedding,all,nwc,cl|mn,n,D,,1699,,1799,,2299,,1999,,winter,,,1969,
-404,Quilted puffer jacket,ja,u,#1F3A5F,casual|college|travel,all,nwc,cl|mn,n,B,,1499,,1599,,1899,,1749,,winter,1599,,1739,
-405,Long wool coat,ja,u,#6B5E4F,office|party|travel|date|interview|wedding,all,nwc,cl|mn,n,N,,2299,,2399,,2999,,2649,,winter,2409,,2479,
-411,Black opaque tights,st,w,#14110F,casual|college|office|brunch|date|travel|interview|party|festive,all,nwc,cl|mn,n,D,,249,,279,,349,,299,,winter,289,,289,
-412,Sheer skin-tone stockings,st,w,#D9B89A,office|party|date|wedding|interview|festive,all,nwc,cl|mn,n,N,,199,,229,,299,,249,,winter,239,,249,
-413,Fleece-lined tights,st,w,#2B2B30,casual|college|travel|brunch,all,nwc,cl|mn,n,D,,349,,379,,449,,399,,winter,,,409,
-421,Wool scarf,sc,u,#8A4B2F,casual|college|travel|office|brunch,all,nwc,cl|mn,n,W,,349,,399,,499,,429,,winter,409,,419,
-422,Pashmina shawl,sc,u,#B08968,party|festive|wedding|office|date,all,nwc,cl|mn,n,N,,899,,979,,1299,,1099,,winter,1019,,1099,
-423,Silk scarf,sc,u,#7A2E3A,office|party|date|brunch|interview,all,nwc,cl|mn,n,W,,499,,549,,699,,599,,all,,,559,
-424,Cotton stole,sc,u,#E8D5B7,casual|college|travel|brunch|office,all,nwc,cl|mn,n,N,,249,,279,,349,,299,,summer|monsoon,289,,289,
-431,Ankle boots,f,u,#2B1B14,office|casual|party|date|college|brunch|travel,all,nwc,cl|mn,n,D,,1499,,1599,,1999,,1749,,winter,1629,,1759,
-432,Knee-high boots,f,w,#14110F,party|date|casual|brunch|travel,all,nwc,cl|mn,n,D,,1999,,2099,,2699,,2349,,winter,2129,,2199,
-433,Waterproof sneakers,f,u,#2D3748,casual|college|travel|brunch,all,nwc,cl|mn,n,D,,999,,1099,,1299,,1149,,monsoon,,,1109,
-434,Rubber clogs,f,u,#3A6B5B,casual|college|travel|brunch,all,nwc,cl|mn,n,G,,599,,649,,799,,699,,monsoon,669,,689,
-435,Strappy flat sandals,f,w,#C98A3A,casual|party|date|brunch|college|festive,all,nwc,cl|mn,n,W,,499,,549,,699,,599,,summer,559,,599,
-436,Comfort slides,f,u,#D8C3A5,casual|college|travel|brunch,all,nwc,cl|mn,n,N,,399,,429,,549,,479,,summer,,,479,
+id,name,category,department,color,occasions,shapes,tones,styles,fit,color_family,image_url,price_meesho,url_meesho,price_flipkart,url_flipkart,price_myntra,url_myntra,price_amazon,url_amazon,weather,price_ajio,url_ajio,price_tatacliq,url_tatacliq,type
+1,Structured shoulder shirt,t,u,#EFE3CF,office|college|interview,pear|rect,nw,cl|mn,n,N,,1109,,1179,,1379,,1259,,all,1229,,1209,,
+2,Wrap-front blouse,t,w,#B5553A,office|party|interview|date|brunch,hourglass|pear,w,cl|iw,f,E,,999,,1169,,1229,,1249,,all,1139,,1159,,
+3,Peplum top,t,w,#1F3A5F,office|party|interview|date,rect|apple,cn,cl|tr,f,B,,889,,1039,,1099,,1109,,all,,,1049,,
+4,V-neck knit top,t,w,#6B7B3A,casual|college|brunch|travel,apple|hourglass,w,mn|bh,n,E,,779,,829,,959,,879,,all,809,,899,,
+5,Soft drape tee,t,w,#C9B8E8,casual|college|brunch|travel|beach|gym,inv|rect,c,tr|mn,r,P,,589,,619,,729,,659,,all,659,,629,,
+6,Classic white tee,t,u,#FFFFFF,casual|college|office|brunch|travel|beach|gym,all,nwc,mn|sw|cl,n,N,,489,,569,,599,,609,,all,,,559,,
+7,Ruffle sleeve top,t,w,#E8A5B5,party|casual|date|brunch|travel,hourglass|pear,cw,tr|bh,n,P,,869,,929,,1079,,989,,all,939,,979,,
+15,Cotton kurti top,t,w,#D98A4B,casual|office|college|interview|brunch|travel|festive|puja,all,wn,iw|bh,r,E,,839,,889,,1039,,949,,all,919,,919,,
+17,Oxford shirt,t,m,#C9D6E8,office|college|casual|interview|brunch|travel,all,nc,cl|mn,n,N,,1129,,1209,,1399,,1289,,all,1189,,1289,,
+18,Crew-neck tee,t,u,#14110F,casual|college|party|date|brunch|travel|beach|gym,all,nwc,mn|sw,n,N,,589,,629,,729,,669,,all,609,,629,,
+19,Polo shirt,t,m,#1F3A5F,casual|office|college|brunch|travel,all,cn,cl,n,B,,739,,869,,919,,929,,all,,,849,,
+20,Oversized hoodie,t,u,#6B7280,casual|college|brunch|travel|gym,all,nc,sw|tr,r,N,,1199,,1409,,1479,,1499,,all,1369,,1399,,
+21,Short kurta,t,m,#E8D9B5,party|casual|office|interview|date|brunch|travel|festive|puja,all,wn,iw,r,N,,1199,,1279,,1479,,1359,,all,1279,,1359,,
+22,Printed shirt,t,u,#B5553A,party|casual|date|brunch|travel|beach,all,w,bh|tr,r,E,,909,,1069,,1129,,1139,,all,999,,1099,,
+23,Linen overshirt,t,u,#D8C3A5,office|casual|interview|brunch|travel|beach,all,wn,mn|cl,r,N,,1289,,1519,,1599,,1609,,all,,,1459,,
+31,Formal white shirt,t,m,#F6F6F2,office|college|interview,all,nwc,cl|mn,n,N,,1109,,1179,,1379,,1259,,all,1159,,1279,,
+32,Checked casual shirt,t,m,#8A3B2E,casual|college|brunch|travel,all,wn,cl|sw,r,E,,829,,979,,1029,,1039,,all,979,,939,,
+33,Denim shirt,t,m,#5B7FA6,casual|college|brunch|travel,all,nc,sw|tr,n,B,,969,,1139,,1199,,1209,,all,,,1119,,
+34,Mandarin collar shirt,t,m,#2F4F4F,office|party|casual|interview|date|brunch|travel,all,nwc,mn|cl,f,E,,1209,,1289,,1499,,1369,,all,1299,,1349,,
+35,Graphic tee,t,m,#222222,casual|college|brunch|travel|beach|gym,all,nwc,sw|tr,r,N,,499,,529,,619,,569,,all,529,,569,,
+36,Henley tee,t,m,#7A8B6F,casual|college|brunch|travel|beach|gym,all,wn,mn,f,E,,609,,719,,759,,759,,all,,,679,,
+37,Nehru jacket,t,m,#1F3A5F,party|office|interview|date|festive|puja|wedding,all,nc,iw|cl,f,B,,2619,,2789,,3239,,2969,,all,2899,,2849,,
+38,Pathani kurta,t,m,#2F2F2F,party|casual|date|brunch|travel|festive|puja,all,nwc,iw,r,N,,1529,,1619,,1889,,1729,,all,1659,,1689,,
+39,Sweatshirt,t,m,#6B7280,casual|college|brunch|travel,all,nwc,sw,r,N,,899,,1059,,1119,,1129,,all,,,1069,,
+301,Silk evening blouse,t,w,#1F2A44,party|office|interview|date|festive|puja|wedding,hourglass|pear|rect,cnw,cl|tr,f,B,,,,,,29699,,27159,,all,26719,,29569,,
+302,Cashmere knit top,t,u,#E3D5C0,office|casual|party|interview|date|brunch|travel,all,nw,cl|mn,n,N,,,,,,35009,,35359,,all,35539,,34129,,
+8,A-line midi skirt,b,w,#1F3A5F,office|party|college|interview|date|brunch,pear|hourglass,cn,cl|iw,n,B,,1269,,1349,,1569,,1439,,all,1339,,1449,,
+9,Straight-leg trousers,b,u,#D8C3A5,office|casual|interview|brunch|travel,apple|rect|pear,wn,cl|mn,n,N,,1399,,1639,,1729,,1749,,all,,,1559,,
+10,Wide-leg trousers,b,u,#2A2530,office|party|casual|interview|date|brunch|travel,inv|rect|hourglass,cn,tr|sw|mn,r,N,,1279,,1499,,1579,,1599,,all,1489,,1459,,
+11,High-waist jeans,b,w,#4A6A8A,casual|college|brunch|travel,hourglass|rect|pear,nc,sw|tr,f,N,,1199,,1279,,1479,,1359,,all,1299,,1329,,
+12,Flared palazzo,b,w,#8A4B2F,casual|party|date|brunch|travel|beach|festive|puja,inv|rect,w,bh|iw,r,E,,999,,1169,,1229,,1249,,all,1119,,1179,,
+13,Relaxed ankle jeans,b,u,#9DB7D5,casual|college|brunch|travel,all,nc,sw|tr,r,N,,1049,,1229,,1299,,1309,,all,,,1269,,
+14,Pleated trousers,b,u,#6B5E4F,office|interview,apple|rect,wn,cl,n,E,,1299,,1379,,1609,,1469,,all,1449,,1399,,
+16,Straight kurta pants,b,w,#F1E7D3,casual|office|college|interview|brunch|travel|festive|puja,all,wn,iw,n,N,,899,,1049,,1109,,1119,,all,,,1049,,
+24,Slim chinos,b,m,#C8B79A,office|casual|college|interview|brunch|travel,all,wn,cl|mn,f,N,,1379,,1469,,1709,,1569,,all,1519,,1519,,
+25,Straight jeans,b,u,#3F5F8A,casual|college|party|date|brunch|travel,all,nc,sw|cl,n,N,,1259,,1339,,1559,,1419,,all,1349,,1409,,
+26,Jogger pants,b,u,#2A2530,casual|college|brunch|travel|gym,all,nwc,sw|tr,r,N,,979,,1149,,1209,,1219,,all,,,1169,,
+27,Cargo pants,b,u,#6B7B3A,casual|college|brunch|travel,all,w,sw|tr,r,E,,1479,,1579,,1839,,1679,,all,1529,,1579,,
+28,Kurta pyjama bottom,b,m,#F1E7D3,party|casual|date|brunch|travel|festive|puja|wedding,all,wn,iw,n,N,,929,,989,,1149,,1059,,all,1029,,1009,,
+29,Tailored trousers,b,u,#1F2A44,office|party|interview|date,all,cn,cl,n,B,,1479,,1739,,1829,,1849,,all,,,1719,,
+41,Formal trousers,b,m,#2B2B30,office|interview,all,nwc,cl|mn,n,N,,1279,,1369,,1589,,1449,,all,1439,,1379,,
+42,Slim-fit jeans,b,m,#2F4A6E,casual|college|party|date|brunch|travel,all,nc,cl|sw|tr,f,B,,1499,,1759,,1849,,1869,,all,1729,,1729,,
+43,Tapered cargo pants,b,m,#6B705C,casual|college|brunch|travel,all,wn,sw|tr,r,E,,1209,,1419,,1499,,1509,,all,,,1419,,
+44,Track pants,b,m,#222222,casual|college|brunch|travel|gym,all,nwc,sw,r,N,,779,,829,,959,,879,,all,819,,889,,
+45,Dhoti pants,b,m,#F1E7D3,party|casual|date|brunch|travel|festive|puja|wedding,all,wn,iw,r,N,,1089,,1159,,1349,,1229,,all,1119,,1159,,
+46,Slim formal chinos,b,m,#8B8F94,office|party|interview|date,all,nwc,cl|mn,f,N,,1379,,1629,,1709,,1729,,all,,,1579,,
+51,Sherwani set,d,m,#8C6D3F,party|date|festive|wedding,all,wn,iw,n,E,,7709,,8209,,9549,,8729,,all,8459,,8459,,
+52,Bandhgala suit set,d,m,#1B1B2F,party|office|interview|date|festive|wedding,all,nc,cl|iw,f,N,,8319,,9779,,10289,,10399,,all,9409,,9789,,
+53,Tracksuit set,d,m,#2D3748,casual|college|gym|wedding,all,nwc,sw,r,N,,2099,,2469,,2589,,2619,,all,,,2519,,
+54,Linen shirt set,d,m,#D8C3A5,casual|office|interview|brunch|travel|beach,all,wn,mn,r,N,,2419,,2579,,2999,,2739,,all,2499,,2579,,
+55,Kurta Nehru set,d,m,#B08968,party|casual|date|brunch|travel|festive|puja|wedding,all,wn,iw,n,E,,3779,,4019,,4679,,4269,,all,4189,,4099,,
+61,Formal oxford shoes,f,m,#2B1B14,office|party|interview|date,all,wn,cl,n,E,,2139,,2279,,2649,,2419,,all,2299,,2399,,
+62,Leather sneakers,f,m,#F4F1EC,casual|college|office|brunch|travel|gym,all,nwc,mn|sw,n,N,,1909,,2249,,2369,,2389,,all,2119,,2299,,
+63,Mojari juttis,f,m,#B8863B,party|casual|date|brunch|travel|festive|puja,all,wn,iw,n,E,,1049,,1229,,1299,,1309,,all,,,1169,,
+64,Sports shoes,f,m,#1F3A5F,casual|college|brunch|travel|gym,all,nc,sw|tr,n,B,,1729,,1839,,2139,,1959,,all,1919,,1879,,
+65,Leather sandals,f,m,#6B4226,casual|party|college|date|brunch|travel|festive|wedding,all,wn,cl,n,E,,1009,,1069,,1249,,1139,,summer|monsoon,1089,,1119,,
+71,Backpack,ba,m,#2B2B30,college|casual|office|interview|brunch|travel,all,nwc,sw|mn,n,N,,1539,,1639,,1909,,1749,,all,1619,,1759,,
+72,Messenger bag,ba,m,#6B4226,office|college|casual|interview|brunch|travel,all,wn,cl,n,E,,1829,,2149,,2259,,2289,,all,1979,,2049,,
+73,Duffel bag,ba,m,#3A3F47,casual|college|brunch|travel|gym,all,nwc,sw,n,N,,1609,,1899,,1999,,2019,,all,,,1839,,
+74,Chronograph watch,wa,m,#9A9A9A,office|party|casual|interview|date|brunch|travel|festive|wedding,all,nwc,cl|mn,n,N,,3459,,3679,,4279,,3919,,all,3759,,3829,,
+75,Smart watch,wa,m,#14110F,casual|college|office|interview|brunch|travel|gym|festive|wedding,all,nwc,mn|sw,n,N,,4199,,4459,,5199,,4749,,all,4469,,4739,,
+76,Leather strap watch,wa,m,#6B4226,office|casual|party|interview|date|brunch|travel|festive|wedding,all,wn,cl,n,E,,2279,,2679,,2819,,2849,,all,,,2759,,
+77,Aviator sunglasses,gl,m,#8A6B2F,casual|party|college|date|brunch|travel|beach|gym,all,wn,cl|tr,n,N,,1129,,1209,,1399,,1289,,all,1269,,1219,,
+78,Wayfarer sunglasses,gl,m,#14110F,casual|college|party|date|brunch|travel|beach|gym,all,nwc,sw|tr,n,N,,849,,899,,1049,,959,,all,929,,929,,
+81,Formal leather belt,be,m,#2B1B14,office|party|interview|date,all,wn,cl,n,E,,769,,819,,949,,869,,all,789,,819,,
+82,Casual canvas belt,be,m,#556B2F,casual|college|brunch|travel,all,wn,sw,n,E,,409,,489,,509,,519,,all,479,,469,,
+83,Black stud earrings,ea,m,#14110F,party|casual|date|brunch|travel,all,nwc,sw|tr,n,N,,399,,469,,499,,499,,all,,,469,,
+84,Silver chain,ne,m,#B8B8B8,casual|party|college|date|brunch|travel|festive|wedding,all,nwc,sw|tr,n,N,,859,,919,,1069,,979,,all,919,,979,,
+85,Oxidised pendant chain,ne,m,#7A7A7A,party|casual|date|brunch|travel|festive|wedding,all,nwc,tr|iw,n,N,,669,,709,,829,,759,,all,699,,769,,
+101,White sneakers,f,u,#FFFFFF,casual|college|office|party|date|brunch|travel|gym,all,nwc,sw|mn|tr,n,N,,1279,,1369,,1589,,1449,,all,1389,,1419,,
+102,Ballet flats,f,w,#D8C3A5,office|casual|party|interview|date|brunch|travel|beach,all,wn,cl|mn,n,N,,829,,979,,1029,,1039,,all,929,,989,,
+103,Block-heel sandals,f,w,#C98A3A,party|office|interview|date|beach|festive|wedding,all,wn,cl|iw,n,E,,1049,,1229,,1299,,1309,,summer|monsoon,,,1269,,
+104,Leather loafers,f,u,#3B2A20,office|casual|college|interview|brunch|travel,all,wn,cl|mn,n,E,,1729,,1839,,2139,,1959,,all,1939,,1859,,
+105,Ankle boots,f,u,#2A2530,casual|party|college|date|travel,all,cn,tr|sw,n,N,,1929,,2049,,2389,,2179,,all,2119,,2119,,
+106,Kolhapuri flats,f,u,#B5753A,casual|party|college|date|brunch|travel|beach|festive|puja,all,w,iw|bh,n,E,,729,,859,,909,,919,,all,,,859,,
+107,Stiletto heels,f,w,#C21E56,party|date|festive|wedding,all,cw,tr,n,B,,1569,,1669,,1949,,1779,,all,1649,,1789,,
+108,Running shoes,f,u,#2E86AB,casual|college|brunch|travel|gym,all,cn,sw,n,B,,1439,,1529,,1779,,1629,,all,1479,,1529,,
+111,Tote bag,ba,u,#8A4B2F,office|casual|college|interview|brunch|travel|beach,all,wn,cl|mn,n,E,,1029,,1089,,1269,,1159,,all,1089,,1159,,
+112,Crossbody bag,ba,u,#1F3A5F,casual|college|party|office|interview|date|brunch|travel|gym,all,cn,tr|sw,n,B,,829,,979,,1029,,1039,,all,909,,1009,,
+113,Clutch,ba,w,#C9A24A,party|date|festive|wedding,all,wn,iw|cl,n,E,,719,,849,,899,,909,,all,,,819,,
+121,Classic watch,wa,u,#B8B8B8,office|casual|college|party|interview|date|brunch|travel|gym,all,nwc,cl|mn,n,N,,1539,,1639,,1909,,1749,,all,1609,,1779,,
+122,Gold watch,wa,u,#C9A24A,office|party|interview|date|festive|puja|wedding,all,wn,cl,n,E,,2079,,2439,,2569,,2599,,all,2449,,2349,,
+131,Black sunglasses,gl,u,#14110F,casual|college|party|date|brunch|travel|beach|gym,all,nwc,sw|tr,n,N,,599,,639,,739,,679,,all,669,,639,,
+132,Round glasses,gl,u,#6B4A2B,office|casual|college|interview|brunch|travel,all,wn,mn|cl,n,E,,749,,879,,929,,929,,all,859,,859,,
+141,Brown leather belt,be,u,#6B4226,office|casual|college|interview|brunch|travel,all,wn,cl,n,E,,509,,549,,639,,579,,all,559,,559,,
+142,Black belt,be,u,#14110F,office|party|casual|interview|date|brunch|travel,all,nwc,cl|mn,n,N,,459,,539,,569,,569,,all,519,,539,,
+151,Gold hoops,ea,w,#C9A24A,party|office|casual|interview|date|brunch|travel|festive|puja|wedding,all,wn,tr|bh|iw,n,E,,509,,549,,639,,579,,all,549,,569,,
+152,Silver studs,ea,u,#C0C0C0,office|casual|college|party|interview|date|brunch|travel|puja,all,cn,mn|cl,n,N,,329,,389,,409,,409,,all,359,,399,,
+161,Gold chain,ne,u,#C9A24A,party|office|casual|interview|date|brunch|travel|festive|puja|wedding,all,wn,tr|cl,n,E,,769,,819,,949,,869,,all,809,,879,,
+162,Pearl necklace,ne,w,#F3EDE2,party|office|interview|date|festive|puja|wedding,all,cwn,cl|iw,n,N,,999,,1169,,1229,,1249,,all,1079,,1119,,
+201,Wrap midi dress,d,w,#7A2E3A,party|office|casual|interview|date|brunch|travel|beach,all,wn,cl|iw,f,E,,1879,,2009,,2329,,2129,,all,1999,,2129,,
+202,Empire-waist dress,d,w,#2E6B5B,party|casual|date|brunch|travel|beach,all,cw,bh|tr,n,B,,1579,,1859,,1959,,1969,,all,1729,,1919,,
+203,Fit-and-flare dress,d,w,#3B2A6B,party|office|interview|date|beach,all,cn,cl|tr,f,B,,1929,,2279,,2399,,2419,,all,,,2189,,
+204,Belted shirt dress,d,w,#C98A3A,office|casual|college|interview|brunch|travel|beach,all,wn,cl|mn,n,E,,1559,,1659,,1929,,1759,,all,1709,,1709,,
+205,Floral maxi dress,d,w,#E8A5B5,party|casual|college|date|brunch|travel|beach,all,cw,bh|tr,r,P,,1679,,1789,,2079,,1899,,all,1809,,1879,,
+206,Denim mini dress,d,w,#4A6A8A,casual|college|party|date|brunch|travel|beach,all,nc,sw|tr,n,N,,1299,,1529,,1609,,1629,,all,,,1559,,
+207,Anarkali kurta set,d,w,#B5553A,party|office|casual|interview|date|brunch|travel|festive|puja|wedding,all,wn,iw,r,E,,2179,,2329,,2699,,2469,,all,2249,,2319,,
+208,Cotton saree,d,w,#D98A4B,party|office|casual|interview|date|brunch|festive|puja|wedding,all,wn,iw|cl,n,E,,2539,,2709,,3149,,2879,,all,2819,,2759,,
+209,Kurta pyjama set,d,m,#E8D9B5,party|casual|date|brunch|travel|festive|puja|wedding,all,wn,iw,r,N,,1809,,2129,,2239,,2259,,all,,,2109,,
+210,Linen co-ord set,d,u,#D8C3A5,casual|office|college|interview|brunch|travel|beach,all,wn,mn|cl,r,N,,1829,,2159,,2269,,2299,,all,2049,,2179,,
+211,Utility jumpsuit,d,w,#6B7B3A,casual|college|party|date|wedding,all,w,sw|tr,r,E,,1629,,1729,,2009,,1839,,all,1689,,1869,,
+303,Tailored wool trousers,b,u,#14110F,office|party|interview|date,all,nwc,cl|mn,n,N,,,,,,41929,,42419,,all,,,41749,,
+304,Pleated silk skirt,b,w,#6B1E3A,party|office|interview|date|festive|puja|wedding,hourglass|pear|rect,cw,cl|tr,f,E,,,,,,40709,,37239,,all,37799,,39359,,
+305,Handwoven silk saree,d,w,#8A1F3D,party|date|festive|puja|wedding,all,wn,iw|cl,n,E,,,,,,98799,,90249,,all,89799,,97359,,
+306,Embroidered lehenga set,d,w,#B08D57,party|date|festive|wedding,all,wn,iw,f,E,,,,,,110969,,112199,,all,,,107119,,
+307,Satin evening gown,d,w,#14213D,party|date|festive|wedding,hourglass|pear|rect,cn,cl|tr,f,B,,,,,,91939,,84149,,all,88039,,86279,,
+308,Tailored wool suit set,d,u,#2B2B30,office|party|interview|date|wedding,all,nwc,cl|mn,n,N,,,,,,81929,,74879,,all,76839,,78399,,
+309,Leather heels,f,w,#14110F,party|office|interview|date|festive|wedding,all,nwc,cl,n,N,,,,,,32609,,32959,,all,,,33439,,
+310,Leather loafers,f,u,#4A2E1F,office|casual|interview|brunch|travel,all,nwc,cl|mn,n,E,,,,,,28649,,28999,,all,27089,,29979,,
+311,Leather handbag,ba,w,#14110F,party|office|interview|date|wedding,all,nwc,cl,n,N,,,,,,76379,,69839,,all,73839,,70919,,
+312,Automatic watch,wa,u,#B08D57,office|party|interview|date|festive|wedding,all,nwc,cl|mn,n,N,,,,,,100899,,101919,,all,100389,,100389,,
+401,Denim jacket,ja,u,#5B7FA6,casual|college|brunch|travel|date,all,nwc,cl|mn,n,B,,1199,,1299,,1499,,1349,,winter,1349,,1299,,
+402,Knit cardigan,ja,u,#B8A58A,office|casual|college|brunch|date|interview,all,nwc,cl|mn,n,N,,899,,979,,1199,,1049,,winter,1019,,1019,,
+403,Tailored blazer,ja,u,#2A2A3A,office|interview|party|date|wedding,all,nwc,cl|mn,n,D,,1699,,1799,,2299,,1999,,winter,,,1969,,
+404,Quilted puffer jacket,ja,u,#1F3A5F,casual|college|travel,all,nwc,cl|mn,n,B,,1499,,1599,,1899,,1749,,winter,1599,,1739,,
+405,Long wool coat,ja,u,#6B5E4F,office|party|travel|date|interview|wedding,all,nwc,cl|mn,n,N,,2299,,2399,,2999,,2649,,winter,2409,,2479,,
+411,Black opaque tights,st,w,#14110F,casual|college|office|brunch|date|travel|interview|party|festive,all,nwc,cl|mn,n,D,,249,,279,,349,,299,,winter,289,,289,,
+412,Sheer skin-tone stockings,st,w,#D9B89A,office|party|date|wedding|interview|festive,all,nwc,cl|mn,n,N,,199,,229,,299,,249,,winter,239,,249,,
+413,Fleece-lined tights,st,w,#2B2B30,casual|college|travel|brunch,all,nwc,cl|mn,n,D,,349,,379,,449,,399,,winter,,,409,,
+421,Wool scarf,sc,u,#8A4B2F,casual|college|travel|office|brunch,all,nwc,cl|mn,n,W,,349,,399,,499,,429,,winter,409,,419,,
+422,Pashmina shawl,sc,u,#B08968,party|festive|wedding|office|date,all,nwc,cl|mn,n,N,,899,,979,,1299,,1099,,winter,1019,,1099,,
+423,Silk scarf,sc,u,#7A2E3A,office|party|date|brunch|interview,all,nwc,cl|mn,n,W,,499,,549,,699,,599,,all,,,559,,
+424,Cotton stole,sc,u,#E8D5B7,casual|college|travel|brunch|office,all,nwc,cl|mn,n,N,,249,,279,,349,,299,,summer|monsoon,289,,289,,
+431,Ankle boots,f,u,#2B1B14,office|casual|party|date|college|brunch|travel,all,nwc,cl|mn,n,D,,1499,,1599,,1999,,1749,,winter,1629,,1759,,
+432,Knee-high boots,f,w,#14110F,party|date|casual|brunch|travel,all,nwc,cl|mn,n,D,,1999,,2099,,2699,,2349,,winter,2129,,2199,,
+433,Waterproof sneakers,f,u,#2D3748,casual|college|travel|brunch,all,nwc,cl|mn,n,D,,999,,1099,,1299,,1149,,monsoon,,,1109,,
+434,Rubber clogs,f,u,#3A6B5B,casual|college|travel|brunch,all,nwc,cl|mn,n,G,,599,,649,,799,,699,,monsoon,669,,689,,
+435,Strappy flat sandals,f,w,#C98A3A,casual|party|date|brunch|college|festive,all,nwc,cl|mn,n,W,,499,,549,,699,,599,,summer,559,,599,,
+436,Comfort slides,f,u,#D8C3A5,casual|college|travel|brunch,all,nwc,cl|mn,n,N,,399,,429,,549,,479,,summer,,,479,,
+437,Mustard cotton kurta,t,w,#C9A24A,casual|college|office|puja|festive,all,nwc,cl|mn,n,E,,799,,849,,979,,899,,all,919,,879,,kurta
+438,Indigo block-print kurta,t,w,#1F3A5F,casual|college|office|travel,all,nwc,cl|mn,n,N,,899,,959,,1099,,1009,,all,1029,,979,,kurta
+439,Maroon festive kurta,t,w,#7A2E3A,festive|puja|wedding|party,all,nwc,cl|mn,n,E,,1299,,1379,,1589,,1459,,all,1489,,1419,,kurta
+440,White chikankari kurta,t,w,#F4F1EC,casual|office|puja|festive|college,all,nwc,cl|mn,n,N,,1499,,1589,,1829,,1679,,all,1709,,1639,,kurta
+441,Teal anarkali kurta,t,w,#2E6B5B,festive|party|wedding|puja,all,nwc,cl|mn,n,B,,1699,,1809,,2079,,1909,,all,1939,,1859,,kurta
+442,Pink cotton kurta set,d,w,#E08DA8,casual|college|puja|festive,all,nwc,cl|mn,n,P,,1599,,1699,,1959,,1799,,all,1829,,1749,,suit
+443,Green silk kurta set,d,w,#2E8B57,festive|wedding|puja|party,all,nwc,cl|mn,n,B,,2799,,2969,,3419,,3139,,all,3199,,3059,,suit
+444,Navy office kurta set,d,w,#1F3A5F,office|college|casual,all,nwc,cl|mn,n,N,,1899,,2019,,2319,,2129,,all,2169,,2069,,suit
+445,Red banarasi saree,d,w,#C0392B,wedding|festive|puja,all,nwc,cl|mn,n,E,,3499,,3709,,4269,,3919,,all,3989,,3819,,saree
+446,Cotton handloom saree,d,w,#D8C3A5,office|casual|puja|college,all,nwc,cl|mn,n,N,,1299,,1379,,1589,,1459,,all,1489,,1419,,saree
+447,Pastel georgette saree,d,w,#E7B7C8,party|festive|wedding|date,all,nwc,cl|mn,n,P,,1899,,2019,,2319,,2129,,all,2169,,2069,,saree
+448,Emerald silk saree,d,w,#2E8B57,wedding|festive|puja,all,nwc,cl|mn,n,B,,5999,,6359,,7319,,6719,,all,6839,,6539,,saree
+449,Black sequin saree,d,w,#14110F,party|date|festive,all,nwc,cl|mn,n,N,,2499,,2649,,3049,,2799,,all,2849,,2729,,saree
+450,Rose bridal-style lehenga,d,w,#D6537F,wedding|festive|party,all,nwc,cl|mn,n,E,,6999,,7419,,8539,,7839,,all,7979,,7629,,lehenga
+451,Royal blue lehenga,d,w,#274690,wedding|party|festive,all,nwc,cl|mn,n,B,,5499,,5829,,6709,,6159,,all,6269,,5999,,lehenga
+452,Mint sangeet lehenga,d,w,#8CCFB5,festive|party|wedding,all,nwc,cl|mn,n,P,,4299,,4559,,5249,,4819,,all,4909,,4689,,lehenga
+453,Black cotton palazzo,b,w,#14110F,casual|office|college|puja|festive|travel,all,nwc,cl|mn,n,N,,599,,639,,739,,679,,all,689,,659,,palazzo
+454,Cream wide-leg palazzo,b,w,#EFE3CF,casual|office|college|puja|festive|travel,all,nwc,cl|mn,n,N,,699,,749,,859,,789,,all,799,,769,,palazzo
+455,Maroon festive palazzo,b,w,#7A2E3A,festive|puja|party|wedding,all,nwc,cl|mn,n,E,,749,,799,,919,,839,,all,859,,819,,palazzo
+456,Phulkari dupatta,sc,w,#C0392B,festive|wedding|puja|casual,all,nwc,cl|mn,n,E,,699,,749,,859,,789,,all,799,,769,,dupatta
+457,Chiffon dupatta,sc,w,#E08DA8,casual|college|puja|festive|party,all,nwc,cl|mn,n,P,,499,,529,,609,,559,,all,569,,549,,dupatta
+458,Silk dupatta with border,sc,w,#C9A24A,wedding|festive|puja,all,nwc,cl|mn,n,E,,899,,959,,1099,,1009,,all,1029,,979,,dupatta
+459,Embroidered gold jutti,f,w,#C9A24A,festive|wedding|puja|party|casual,all,nwc,cl|mn,n,E,,799,,849,,979,,899,,all,919,,879,,jutti
+460,Kolhapuri flats,f,u,#B08968,casual|college|travel|puja|office,all,nwc,cl|mn,n,E,,599,,639,,739,,679,,all,689,,659,,jutti
+461,Velvet maroon jutti,f,w,#7A2E3A,wedding|festive|party|puja,all,nwc,cl|mn,n,E,,999,,1059,,1219,,1119,,all,1139,,1089,,jutti
+462,Men's white cotton kurta,t,m,#F4F1EC,casual|puja|festive|college,all,nwc,cl|mn,n,N,,899,,959,,1099,,1009,,all,1029,,979,,kurta
+463,Men's navy short kurta,t,m,#1F3A5F,casual|college|travel|office,all,nwc,cl|mn,n,N,,999,,1059,,1219,,1119,,all,1139,,1089,,kurta
+464,Men's maroon silk kurta,t,m,#7A2E3A,wedding|festive|puja,all,nwc,cl|mn,n,E,,1799,,1909,,2199,,2019,,all,2059,,1969,,kurta
+465,Men's tan mojari,f,m,#B08968,festive|wedding|puja|casual,all,nwc,cl|mn,n,E,,999,,1059,,1219,,1119,,all,1139,,1089,,jutti
+466,Men's cream cotton pyjama,b,m,#EFE3CF,casual|puja|festive|travel,all,nwc,cl|mn,n,N,,599,,639,,739,,679,,all,689,,659,,pyjama
+467,Maroon velvet blouse,t,w,#7A2E3A,festive|wedding|party|puja,all,nwc,cl|mn,n,E,,699,,749,,859,,789,,all,799,,769,,blouse
+468,Gold brocade blouse,t,w,#C9A24A,wedding|festive|party|puja,all,nwc,cl|mn,n,E,,899,,959,,1099,,1009,,all,1029,,979,,blouse
+469,Black halter blouse,t,w,#14110F,party|date|festive,all,nwc,cl|mn,n,N,,599,,639,,739,,679,,all,689,,659,,blouse
+470,Ivory cotton blouse,t,w,#F4F1EC,casual|office|puja|festive,all,nwc,cl|mn,n,N,,499,,529,,609,,559,,all,569,,549,,blouse
+471,Emerald flared long skirt,b,w,#2E6B5B,festive|party|wedding|puja|date,all,nwc,cl|mn,n,B,,1299,,1379,,1589,,1459,,all,1489,,1419,,lskirt
+472,Mustard printed long skirt,b,w,#C9A24A,casual|college|puja|festive|travel,all,nwc,cl|mn,n,E,,999,,1059,,1219,,1119,,all,1139,,1089,,lskirt
+473,Blush sequin skirt,b,w,#E7B7C8,party|wedding|festive,all,nwc,cl|mn,n,P,,1799,,1909,,2199,,2019,,all,2059,,1969,,lskirt
+474,Gold embroidered clutch,ba,w,#C9A24A,wedding|festive|party|puja|date,all,nwc,cl|mn,n,E,,699,,749,,859,,789,,all,799,,769,,clutch
+475,Maroon potli bag,ba,w,#7A2E3A,festive|wedding|puja|party,all,nwc,cl|mn,n,E,,599,,639,,739,,679,,all,689,,659,,clutch
+476,Silver stone clutch,ba,w,#BFC3C9,party|wedding|date|festive,all,nwc,cl|mn,n,N,,849,,899,,1039,,959,,all,969,,929,,clutch
+477,Gold strappy sandals,f,w,#C9A24A,party|wedding|festive|date|puja,all,nwc,cl|mn,n,E,,899,,959,,1099,,1009,,all,1029,,979,,sandals
+478,Tan flat sandals,f,w,#B08968,casual|college|puja|festive|travel,all,nwc,cl|mn,n,E,,599,,639,,739,,679,,all,689,,659,,sandals
+479,Gold jhumka earrings,ea,w,#C9A24A,wedding|festive|puja|party|date,all,nwc,cl|mn,n,E,,399,,429,,489,,449,,all,459,,439,,jhumka
+480,Oxidised silver jhumka,ea,w,#9AA0A6,casual|college|festive|puja|party,all,nwc,cl|mn,n,N,,299,,319,,369,,339,,all,349,,329,,jhumka
+481,Pearl drop jhumka,ea,w,#F4F1EC,wedding|festive|party|date|puja,all,nwc,cl|mn,n,N,,549,,589,,669,,619,,all,629,,599,,jhumka
+482,Cream Nehru jacket,ja,m,#EFE3CF,festive|wedding|puja|party|casual,all,nwc,cl|mn,n,N,,1499,,1589,,1829,,1679,,all,1709,,1639,,nehru
+483,Navy Nehru jacket,ja,m,#1F3A5F,festive|wedding|puja|party|office|casual,all,nwc,cl|mn,n,N,,1599,,1699,,1959,,1799,,all,1829,,1749,,nehru
+484,Maroon brocade Nehru jacket,ja,m,#7A2E3A,wedding|festive|puja|party,all,nwc,cl|mn,n,E,,2199,,2339,,2689,,2469,,all,2509,,2399,,nehru
+485,Black cotton pyjama,b,m,#14110F,casual|puja|festive|travel,all,nwc,cl|mn,n,N,,649,,689,,799,,729,,all,739,,709,,pyjama
+486,Tan chelsea boots,f,m,#8B5E3C,casual|college|party|date|office|travel,all,nwc,cl|mn,n,E,,2499,,2649,,3049,,2799,,all,2849,,2729,,boots
+487,Black leather boots,f,m,#14110F,party|date|casual|college|travel,all,nwc,cl|mn,n,N,,2999,,3179,,3659,,3359,,all,3419,,3269,,boots
+488,Kashmiri embroidered shawl,sc,w,#B5553A,casual|festive|puja|wedding|office|travel,all,nwc,cl|mn,n,E,,1499,,1589,,1829,,1679,,winter,1709,,1639,,shawl
+489,Pashmina-style wool shawl,sc,u,#8A8A8A,casual|office|college|festive|travel|puja,all,nwc,cl|mn,n,N,,999,,1059,,1219,,1119,,winter,1139,,1089,,shawl
+490,Men's check wool shawl,sc,m,#3A3F47,casual|office|festive|puja|travel,all,nwc,cl|mn,n,N,,1199,,1279,,1469,,1349,,winter,1369,,1309,,shawl
+491,Sage linen co-ord set,d,w,#8CAF8C,casual|college|travel|brunch|office,all,nwc,cl|mn,n,P,,1799,,1909,,2199,,2019,,all,2059,,1969,,coord
+492,Printed rayon co-ord set,d,w,#C9A24A,casual|college|travel|brunch|party,all,nwc,cl|mn,n,E,,1499,,1589,,1829,,1679,,summer|monsoon,1709,,1639,,coord
+493,Men's linen co-ord set,d,m,#D8C3A5,casual|travel|brunch|college,all,nwc,cl|mn,n,N,,1999,,2119,,2439,,2239,,summer|monsoon,2279,,2179,,coord
+494,Navy women's pant suit,d,w,#1F3A5F,office|interview|party,all,nwc,cl|mn,n,N,,3499,,3709,,4269,,3919,,all,3989,,3819,,bsuit
+495,Ivory formal pant suit,d,w,#EFE3CF,office|interview|party|wedding,all,nwc,cl|mn,n,N,,3999,,4239,,4879,,4479,,all,4559,,4359,,bsuit
+496,Men's charcoal 2-piece suit,d,m,#3A3F47,office|interview|party|wedding|date,all,nwc,cl|mn,n,N,,5499,,5829,,6709,,6159,,all,6269,,5999,,bsuit
+497,Men's navy 3-piece suit,d,m,#1F3A5F,wedding|interview|office|party,all,nwc,cl|mn,n,N,,7999,,8479,,9759,,8959,,all,9119,,8719,,bsuit
