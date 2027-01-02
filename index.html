@@ -2029,6 +2029,9 @@ var d1=draw;draw=function(){d1.apply(this,arguments);try{var lv=K2.lv;if(lv){var
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.k2c2[data-lid]');if(!c||e.target.closest('button,a,summary,details,input,select'))return;k2apply('lvo',c.getAttribute('data-lid'))},false);
 })();
 </script>
+<script>(function(){var TOP=/\b(t-?shirt|tee|top|shirt|blouse|kurti|kurta|sweater|hoodie|sweatshirt|tank|polo|tunic)\b/i,BOT=/\b(jeans|trousers?|pants?|palazzo|leggings?|jeggings?|shorts|skirt|culottes|joggers?|cargos?)\b/i,SHO=/\b(shoes?|sneakers?|sandals?|heels?|boots?|loafers?|slippers?|flats?|sliders?|juttis?|mojaris?|footwear)\b/i;
+function fixc(){var ch=0;try{(W||[]).forEach(function(w){if(!w||!w.own||!w.n||w.ty||w.cfx)return;var n=String(w.n);if(w.c=='f'&&!SHO.test(n)){if(BOT.test(n)&&!/short sleeve/i.test(n)){w.c='b';w.cfx=1;ch++}else if(TOP.test(n)){w.c='t';w.cfx=1;ch++}}else if(w.c=='t'&&BOT.test(n)&&!TOP.test(n)&&!/short sleeve/i.test(n)){w.c='b';w.cfx=1;ch++}});if(ch){try{if(typeof sv=='function')sv()}catch(e){}}}catch(e){}return ch}
+var d2=draw;draw=function(){var c=fixc();d2.apply(this,arguments)};try{if(fixc())draw()}catch(e){}})();</script>
 <script src="sync.js"></script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))</script></body>
 </html>
